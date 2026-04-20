@@ -1,0 +1,12 @@
+Flask==2.3.0
+Flask-CORS==4.0.0
+pymongo==4.4.0
+cryptography==45.0.7
+python-dotenv==1.0.0
+pyotp==2.9.0
+pytz==2024.1  # Hong Kong Time (UTC+8) timezone support
+qrcode==7.4.2
+requests==2.31.0
+Werkzeug==2.3.0
+Pillow==10.2.0  # Required for QR code image saving in otp.py
+pypng==0.0.21   # Updated for Python 3.11 compatibility
